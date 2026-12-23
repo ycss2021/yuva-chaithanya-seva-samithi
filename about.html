@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About Us | YCSS NGO</title>
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q05J0LCXW9"></script>
@@ -28,21 +28,47 @@
   .nav-links a.active { text-decoration: underline; text-underline-offset: 4px; }
   .nav-links .donate-btn { background: #ff8c00; color: #fff; padding: 7px 14px; border-radius: 999px; font-weight: 600; }
 
-  .about-home, .vision-mission { max-width: 1100px; margin: 24px auto; padding: 0 16px; }
-  .vision-mission { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-  .vision-mission .box { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 3px 10px rgba(0,0,0,0.06); }
+  .about-home, .vision-mission { max-width: 1100px; margin: 18px auto; padding: 16px 20px; }
+  .about-home h1, .about-home h2 { margin: 0 0 10px; color: #0b3c6d; }
+  .about-home p { margin: 0 0 10px; line-height: 1.6; }
 
-  .values-section { max-width: 1100px; margin: 28px auto 20px; padding: 0 16px; text-align: center; }
-  .values-section h2 { font-size: 28px; color: #0b3c6d; margin: 0 0 20px; }
-  .values-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-  .value-card { background: #fff; padding: 18px; border-radius: 10px; border-top: 4px solid #0b3c6d; box-shadow: 0 3px 10px rgba(0,0,0,0.08); text-align: center; }
+  .vision-mission { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding-top: 0; padding-bottom: 0; }
+  .vision-mission .box { background: #fff; padding: 18px 20px; border-radius: 10px; box-shadow: 0 3px 10px rgba(0,0,0,0.06); }
+  .vision-mission .box h2 { margin: 0 0 8px; color: #0b3c6d; }
+  .vision-mission .box p { margin: 0; line-height: 1.6; }
+
+  .values-section { max-width: 1100px; margin: 20px auto; padding: 0 16px; text-align: center; }
+  .values-section h2 { font-size: 28px; color: #0b3c6d; margin: 0 0 14px; }
+  .values-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .value-card { background: #fff; padding: 16px; border-radius: 10px; border-top: 4px solid #0b3c6d; box-shadow: 0 3px 10px rgba(0,0,0,0.08); text-align: center; }
   .value-icon { font-size: 24px; margin-bottom: 6px; }
   .value-card h3 { font-size: 18px; color: #0b3c6d; margin: 0 0 6px; }
   .value-card p { font-size: 14px; color: #555; line-height: 1.45; margin: 0; }
 
-  .site-footer { background: #002147; color: #fff; text-align: center; padding: 32px 16px; margin-top: 28px; }
+  /* Compact Registration Details card */
+  .reg-box {
+    background: #fff;
+    border-radius: 10px;
+    padding: 16px 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+    text-align: left;
+  }
+  .reg-box h2 { text-align: center; margin-bottom: 12px; }
+  .reg-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 20px;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .reg-list li { padding: 4px 0; border-bottom: 1px solid #eef2f6; }
+
+  .site-footer { background: #002147; color: #fff; text-align: center; padding: 28px 16px; margin-top: 20px; }
   .site-footer p { margin: 6px 0; }
-  .social-icons { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 16px; flex-wrap: wrap; }
+  .social-icons { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 14px; flex-wrap: wrap; }
   .social-icons a { width: 48px; height: 48px; border-radius: 50%; background: #003366; color: #fff; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; overflow: hidden; }
   .social-icons a:hover { background: #25D366; transform: translateY(-3px); }
   .social-icons a svg { width: 20px; height: 20px; fill: currentColor; display: block; }
@@ -52,6 +78,7 @@
   @media (max-width: 900px) {
     .values-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .vision-mission { grid-template-columns: 1fr; }
+    .reg-list { grid-template-columns: 1fr; }
   }
   @media (max-width: 600px) {
     .values-grid { grid-template-columns: 1fr; }
@@ -113,16 +140,16 @@
   </div>
 </section>
 
-<section class="about-home">
+<section class="about-home reg-box">
   <h2>Registration Details</h2>
-  <p>
-    <b>Organization :</b> Yuva Chaithanya Seva Samithi (YCSS)<br><br>
-    <b>Registration No :</b> 322/2021<br><br>
-    <b>Registered Under :</b> Andhra Pradesh Societies Registration Act, 2001<br><br>
-    <b>President :</b> Leela Vinod Kumar Nalla<br><br>
-    <b>Email :</b> info@ycssngo.org<br><br>
-    <b>Mobile :</b> +91 9553946444
-  </p>
+  <ul class="reg-list">
+    <li><b>Organization:</b> Yuva Chaithanya Seva Samithi (YCSS)</li>
+    <li><b>Registration No:</b> 322/2021</li>
+    <li><b>Registered Under:</b> Andhra Pradesh Societies Registration Act, 2001</li>
+    <li><b>President:</b> Leela Vinod Kumar Nalla</li>
+    <li><b>Email:</b> info@ycssngo.org</li>
+    <li><b>Mobile:</b> +91 9553946444</li>
+  </ul>
 </section>
 
 <footer class="site-footer">
