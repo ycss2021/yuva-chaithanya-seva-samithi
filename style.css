@@ -1204,3 +1204,70 @@ box-shadow:0 0 5px #ff9800;
 }
 
 }
+/* Core Values Compact & Modern Design */
+.core-values {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.core-values h2 {
+  font-size: 32px;
+  color: #0b3c6d;
+  margin-bottom: 30px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 cards per row on desktop */
+  gap: 20px;
+}
+
+.value-card {
+  background: #ffffff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  border-top: 4px solid #0b3c6d;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  text-align: center;
+  height: auto;
+  min-height: auto;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.value-icon {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.value-card h3 {
+  font-size: 20px;
+  color: #0b3c6d;
+  margin: 0 0 8px 0;
+}
+
+.value-card p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Tablet & Mobile Responsive */
+@media (max-width: 900px) {
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+}
