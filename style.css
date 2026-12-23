@@ -1,6 +1,6 @@
 /*=================================================
 YCSS NGO - Professional Website
-Version : 2.1 (Cleaned & Gap-Fixed)
+Version : 2.2 (Hero WebP + Composited Anim + Contrast Fixed)
 ==================================================*/
 
 *, *::before, *::after {
@@ -13,7 +13,7 @@ Version : 2.1 (Cleaned & Gap-Fixed)
 
 body {
   background: #f7f9fc;
-  color: #333;
+  color: #222;
   line-height: 1.7;
   overflow-x: hidden;
 }
@@ -73,7 +73,7 @@ header {
 
 .logo p {
   margin: 2px 0 0;
-  color: #ddd;
+  color: #e6eef8;
   font-size: 13px;
   letter-spacing: .5px;
 }
@@ -114,39 +114,41 @@ nav a:hover::after {
   width: 100%;
 }
 
-/* DONATE BUTTON */
+/* DONATE BUTTON (Composited animation only - no box-shadow keyframe) */
 .donate-btn,
 nav a[href="donate.html"] {
-  background: linear-gradient(45deg, #ff9800, #ff5722);
+  background: #b83b00;
   color: #fff !important;
   padding: 9px 18px;
   border-radius: 30px;
   font-weight: 700;
   text-decoration: none;
-  animation: donateGlow 1.8s infinite;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .25);
+  animation: donatePulse 2.4s ease-in-out infinite;
+  will-change: transform, opacity;
 }
 
 .donate-btn::before {
   content: "❤️ ";
   display: inline-block;
-  animation: heartBeat 1s infinite;
+  animation: heartBeat 1.2s infinite;
 }
 
 @keyframes heartBeat {
   0%, 50%, 100% { transform: scale(1); }
-  25%, 75% { transform: scale(1.22); }
+  25%, 75% { transform: scale(1.18); }
 }
 
-@keyframes donateGlow {
-  0%, 100% { box-shadow: 0 0 6px rgba(255, 152, 0, .7); }
-  50% { box-shadow: 0 0 20px rgba(255, 152, 0, .95); }
+@keyframes donatePulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.03); opacity: 0.94; }
 }
 
 /* HERO */
 .hero {
   height: 85vh;
-  background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
-    url("IMG_20230207_112610.jpg") center center / cover no-repeat;
+  background: linear-gradient(rgba(0, 22, 48, .55), rgba(0, 22, 48, .65)),
+    url("/hero.webp") center center / cover no-repeat;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -186,10 +188,11 @@ nav a[href="donate.html"] {
   box-shadow: 0 10px 25px rgba(0,0,0,.2);
 }
 
-.btn { background: #ff6b00; color: #fff; }
-.btn:hover { background: #e75d00; transform: translateY(-3px); }
-.btn2 { background: #fff; color: #003366; }
-.btn2:hover { background: #FFD700; transform: translateY(-3px); }
+/* High-contrast accessible buttons */
+.btn { background: #b83b00; color: #fff; }
+.btn:hover { background: #8f2d00; transform: translateY(-3px); }
+.btn2 { background: #fff; color: #002147; }
+.btn2:hover { background: #FFD700; color: #002147; transform: translateY(-3px); }
 
 .btn.disabled {
   pointer-events: none;
@@ -223,8 +226,8 @@ nav a[href="donate.html"] {
   box-shadow: 0 10px 28px rgba(0,0,0,.08);
 }
 
-.impact-box h3 { font-size: 44px; color: #ff6b00; margin-bottom: 8px; }
-.impact-box p { font-size: 18px; color: #555; }
+.impact-box h3 { font-size: 44px; color: #b83b00; margin-bottom: 8px; }
+.impact-box p { font-size: 18px; color: #2b3542; }
 
 /* ABOUT & VISION/MISSION */
 .about-home {
@@ -246,7 +249,7 @@ nav a[href="donate.html"] {
   margin: 0 auto 12px;
   font-size: 17px;
   line-height: 1.75;
-  color: #444;
+  color: #333;
 }
 
 .vision-mission {
@@ -266,7 +269,7 @@ nav a[href="donate.html"] {
 }
 
 .box h2 { font-size: 28px; margin-bottom: 12px; color: #003366; }
-.box p { font-size: 17px; color: #555; }
+.box p { font-size: 17px; color: #333; }
 
 /* PROGRAMS (Gap-free grid) */
 .programs {
@@ -314,7 +317,7 @@ nav a[href="donate.html"] {
 .card p {
   font-size: 15px;
   line-height: 1.65;
-  color: #555;
+  color: #333;
   margin: 0;
 }
 
@@ -357,7 +360,7 @@ nav a[href="donate.html"] {
 
 .value-icon { font-size: 26px; margin-bottom: 8px; }
 .value-card h3 { font-size: 19px; color: #0b3c6d; margin-bottom: 6px; }
-.value-card p { font-size: 14px; color: #555; line-height: 1.5; }
+.value-card p { font-size: 14px; color: #333; line-height: 1.5; }
 
 /* PRESS SLIDER & CONTACT */
 .press-slider {
@@ -389,7 +392,7 @@ nav a[href="donate.html"] {
 }
 
 .contact-details a { text-decoration: none; color: #003366; font-weight: 700; }
-.contact-details a:hover { color: #ff6b00; }
+.contact-details a:hover { color: #b83b00; }
 .map-frame { width: 100%; height: 420px; border: 3px solid #fff; border-radius: 14px; box-shadow: 0 8px 25px rgba(0,0,0,.2); }
 
 /* FOOTER */
@@ -438,14 +441,14 @@ footer hr { border: 1px solid rgba(255,255,255,.15); margin: 18px 0; }
   font-size: 20px;
 }
 
-.social-icons a:hover { background: #25D366; transform: translateY(-3px); }
+.social-icons a:hover { background: #128c7e; transform: translateY(-3px); }
 
-/* FLOATING BUTTONS */
+/* FLOATING BUTTONS (High-contrast WhatsApp green) */
 .whatsapp-float {
   position: fixed;
   bottom: 22px;
   right: 22px;
-  background: #25D366;
+  background: #128c7e;
   color: #fff;
   padding: 13px 18px;
   border-radius: 50px;
@@ -458,7 +461,7 @@ footer hr { border: 1px solid rgba(255,255,255,.15); margin: 18px 0; }
   font-weight: 600;
 }
 
-.whatsapp-float:hover { background: #1EBE5D; }
+.whatsapp-float:hover { background: #0e6e63; }
 .wa-icon { font-size: 26px; line-height: 1; }
 
 #topBtn {
@@ -492,6 +495,7 @@ footer hr { border: 1px solid rgba(255,255,255,.15); margin: 18px 0; }
   .whatsapp-float span { display: none; }
   .whatsapp-float { width: 56px; height: 56px; padding: 0; justify-content: center; }
 }
+
 /* Footer Social Icons Only (No text pills) */
 footer .social-links a,
 footer .social-icons a {
@@ -516,6 +520,7 @@ footer .social-icons a i {
   font-style: normal !important;
   line-height: 1 !important;
 }
+
 /* Footer exact screenshot look + crisp icons (no missing-glyph boxes) */
 footer {
   background: #002147 !important;
@@ -552,7 +557,7 @@ footer .social-links a {
 
 footer .social-icons a:hover,
 footer .social-links a:hover {
-  background: #25D366 !important;
+  background: #128c7e !important;
   transform: translateY(-3px);
 }
 
