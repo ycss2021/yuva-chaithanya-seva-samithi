@@ -1,6 +1,6 @@
 /*=================================================
 YCSS NGO - Professional Website
-Version : 2.2 (Hero WebP + Composited Anim + Contrast Fixed)
+Version : 2.3 (Hero WebP + Composited Anim + WhatsApp Contrast Fixed)
 ==================================================*/
 
 *, *::before, *::after {
@@ -441,15 +441,15 @@ footer hr { border: 1px solid rgba(255,255,255,.15); margin: 18px 0; }
   font-size: 20px;
 }
 
-.social-icons a:hover { background: #128c7e; transform: translateY(-3px); }
+.social-icons a:hover { background: #004d40; transform: translateY(-3px); }
 
-/* FLOATING BUTTONS (High-contrast WhatsApp green) */
+/* FLOATING BUTTONS (WCAG AA contrast for Chat with YCSS) */
 .whatsapp-float {
   position: fixed;
   bottom: 22px;
   right: 22px;
-  background: #128c7e;
-  color: #fff;
+  background: #004d40 !important;
+  color: #ffffff !important;
   padding: 13px 18px;
   border-radius: 50px;
   display: flex;
@@ -459,9 +459,11 @@ footer hr { border: 1px solid rgba(255,255,255,.15); margin: 18px 0; }
   box-shadow: 0 5px 15px rgba(0,0,0,.25);
   z-index: 9999;
   font-weight: 600;
+  contain: layout style;
 }
 
-.whatsapp-float:hover { background: #0e6e63; }
+.whatsapp-float:hover { background: #00332b !important; }
+.whatsapp-float span { color: #ffffff !important; }
 .wa-icon { font-size: 26px; line-height: 1; }
 
 #topBtn {
@@ -557,7 +559,7 @@ footer .social-links a {
 
 footer .social-icons a:hover,
 footer .social-links a:hover {
-  background: #128c7e !important;
+  background: #004d40 !important;
   transform: translateY(-3px);
 }
 
