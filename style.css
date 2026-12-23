@@ -516,3 +516,50 @@ footer .social-icons a i {
   font-style: normal !important;
   line-height: 1 !important;
 }
+/* Footer exact screenshot look + crisp icons (no missing-glyph boxes) */
+footer {
+  background: #002147 !important;
+  color: #fff !important;
+  padding: 32px 20px !important;
+  text-align: center !important;
+  margin-top: 0 !important;
+}
+
+footer .social-icons,
+footer .social-links {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 14px !important;
+  margin-top: 18px !important;
+  flex-wrap: wrap !important;
+}
+
+footer .social-icons a,
+footer .social-links a {
+  width: 48px !important;
+  height: 48px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  background: #003366 !important;
+  color: #fff !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-decoration: none !important;
+  overflow: hidden !important;
+}
+
+footer .social-icons a:hover,
+footer .social-links a:hover {
+  background: #25D366 !important;
+  transform: translateY(-3px);
+}
+
+footer .social-icons a svg,
+footer .social-links a svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+  display: block;
+}
