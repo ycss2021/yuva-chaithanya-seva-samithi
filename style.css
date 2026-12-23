@@ -492,3 +492,27 @@ footer hr { border: 1px solid rgba(255,255,255,.15); margin: 18px 0; }
   .whatsapp-float span { display: none; }
   .whatsapp-float { width: 56px; height: 56px; padding: 0; justify-content: center; }
 }
+/* Footer Social Icons Only (No text pills) */
+footer .social-links a,
+footer .social-icons a {
+  width: 42px;
+  height: 42px;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  background: #0b3c6d !important;
+  color: #fff !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 18px !important;
+  text-decoration: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+}
+
+footer .social-links a i,
+footer .social-icons a i {
+  font-family: "Font Awesome 6 Brands" !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 1 !important;
+}
