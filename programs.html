@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Programs | YCSS NGO</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-  <!-- Google tag (gtag.js) -->
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q05J0LCXW9"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -15,167 +15,174 @@
 
   gtag('config', 'G-Q05J0LCXW9');
 </script>
+<style>
+  body { margin: 0; font-family: Arial, sans-serif; background: #f5f7fa; color: #222; }
+  .site-header { background: #0b3c6d; color: #fff; padding: 10px 18px; }
+  .site-header .container { max-width: 1240px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .site-header .logo { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; white-space: nowrap; }
+  .site-header .logo img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+  .site-header .logo h1 { margin: 0; font-size: 20px; line-height: 1.1; }
+  .site-header .logo p { margin: 2px 0 0; font-size: 12px; opacity: 0.9; }
+  .nav-links { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .nav-links a { color: #fff; text-decoration: none; font-size: 13px; white-space: nowrap; }
+  .nav-links a.active { text-decoration: underline; text-underline-offset: 4px; }
+  .nav-links .donate-btn { background: #ff8c00; color: #fff; padding: 7px 14px; border-radius: 999px; font-weight: 600; }
+
+  .about-home { max-width: 1100px; margin: 32px auto 14px; padding: 0 16px; text-align: center; }
+  .about-home h1 { font-size: 32px; color: #0b3c6d; margin: 0 0 10px; }
+  .about-home p { font-size: 15px; color: #555; max-width: 820px; margin: 0 auto; line-height: 1.55; }
+
+  .programs { max-width: 1100px; margin: 20px auto 32px; padding: 0 16px; }
+  .program-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .card { background: #fff; padding: 20px; border-radius: 10px; border-top: 4px solid #0b3c6d; box-shadow: 0 3px 10px rgba(0,0,0,0.08); text-align: left; }
+  .card h3 { font-size: 18px; color: #0b3c6d; margin: 0 0 8px; }
+  .card p { font-size: 14px; color: #555; line-height: 1.5; margin: 0; }
+
+  .site-footer { background: #0b3c6d; color: #fff; text-align: center; padding: 28px 16px; margin-top: 36px; }
+  .site-footer p { margin: 6px 0; }
+  .social-icons { display: flex; justify-content: center; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+  .social-icons a { color: #fff; text-decoration: none; width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.45); display: inline-flex; align-items: center; justify-content: center; font-size: 14px; }
+
+  .whatsapp-float { position: fixed; right: 18px; bottom: 18px; width: 52px; height: 52px; border-radius: 50%; background: #25d366; color: #fff; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+
+  @media (max-width: 900px) {
+    .program-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 600px) {
+    .program-grid { grid-template-columns: 1fr; }
+  }
+</style>
 </head>
 
 <body>
 
-<header>
-<div class="container">
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <img src="YCSS-logo.jpg" alt="YCSS Logo">
+      <div>
+        <h1>YCSS NGO</h1>
+        <p>Yuva Chaithanya Seva Samithi</p>
+      </div>
+    </a>
 
-<div class="logo">
-<h1>YCSS NGO</h1>
-<p>Yuva Chaithanya Seva Samithi</p>
-</div>
-
-<nav>
-
-<a href="donate.html" class="donate-btn">Donate Now</a>
-
-<a href="index.html">Home</a>
-
-<a href="about.html">About</a>
-
-<a href="programs.html">Programs</a>
-
-<a href="projects.html">Projects</a>
-
-<a href="gallery.html">Gallery</a>
-
-<a href="volunteer.html">Volunteer</a>
-
-<a href="certificate.html">Certificates</a>
-
-<a href="reports.html">Reports</a>
-
-<a href="contact.html">Contact</a>
-
-</nav>
-
-</div>
+    <nav class="nav-links">
+      <a href="donate.html" class="donate-btn">Donate Now</a>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="programs.html" class="active">Programs</a>
+      <a href="projects.html">Projects</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="volunteer.html">Volunteer</a>
+      <a href="certificate.html">Certificates</a>
+      <a href="reports.html">Reports</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
 </header>
 
 <section class="about-home">
-
-<h1>Our Programmes</h1>
-
-<p>
-
-YCSS implements community-based development programmes focusing on improving the quality of life of children, women, youth, tribal communities and vulnerable families.
-
-</p>
-
+  <h1>Our Programmes</h1>
+  <p>
+    YCSS implements community-based development programmes focusing on improving the quality of life of children, women, youth, tribal communities and vulnerable families.
+  </p>
 </section>
 
 <section class="programs">
+  <div class="program-grid">
+    <div class="card">
+      <h3>🏥 Health &amp; Nutrition</h3>
+      <p>
+        Medical camps, health awareness, HIV/AIDS awareness, adolescent health, nutrition and preventive healthcare programmes.
+      </p>
+    </div>
 
-<div class="program-grid">
+    <div class="card">
+      <h3>📚 Education</h3>
+      <p>
+        School education support, scholarships, digital literacy, career guidance and learning enhancement.
+      </p>
+    </div>
 
-<div class="card">
-<h3>🏥 Health & Nutrition</h3>
-<p>
-Medical camps, health awareness, HIV/AIDS awareness, adolescent health, nutrition and preventive healthcare programmes.
-</p>
-</div>
+    <div class="card">
+      <h3>👧 Child Rights &amp; Protection</h3>
+      <p>
+        Child rights awareness, POCSO awareness, prevention of child labour, child marriage and child abuse.
+      </p>
+    </div>
 
-<div class="card">
-<h3>📚 Education</h3>
-<p>
-School education support, scholarships, digital literacy, career guidance and learning enhancement.
-</p>
-</div>
+    <div class="card">
+      <h3>👩 Women Empowerment</h3>
+      <p>
+        Skill development, SHG strengthening, financial literacy, leadership development and entrepreneurship.
+      </p>
+    </div>
 
-<div class="card">
-<h3>👧 Child Rights & Protection</h3>
-<p>
-Child rights awareness, POCSO awareness, prevention of child labour, child marriage and child abuse.
-</p>
-</div>
+    <div class="card">
+      <h3>🌱 Livelihood Promotion</h3>
+      <p>
+        Natural farming, MEDP, LEDP, entrepreneurship development and sustainable income generation.
+      </p>
+    </div>
 
-<div class="card">
-<h3>👩 Women Empowerment</h3>
-<p>
-Skill development, SHG strengthening, financial literacy, leadership development and entrepreneurship.
-</p>
-</div>
+    <div class="card">
+      <h3>🌍 Environment</h3>
+      <p>
+        Tree plantation, climate awareness, biodiversity conservation and environmental sustainability.
+      </p>
+    </div>
 
-<div class="card">
-<h3>🌱 Livelihood Promotion</h3>
-<p>
-Natural farming, MEDP, LEDP, entrepreneurship development and sustainable income generation.
-</p>
-</div>
+    <div class="card">
+      <h3>💻 Digital Safety</h3>
+      <p>
+        Cyber safety, responsible internet usage, online child protection and digital awareness.
+      </p>
+    </div>
 
-<div class="card">
-<h3>🌍 Environment</h3>
-<p>
-Tree plantation, climate awareness, biodiversity conservation and environmental sustainability.
-</p>
-</div>
+    <div class="card">
+      <h3>🏫 SHE Programme</h3>
+      <p>
+        School Health Education Programme focusing on adolescent health, menstrual hygiene and life skills.
+      </p>
+    </div>
 
-<div class="card">
-<h3>💻 Digital Safety</h3>
-<p>
-Cyber safety, responsible internet usage, online child protection and digital awareness.
-</p>
-</div>
-
-<div class="card">
-<h3>🏫 SHE Programme</h3>
-<p>
-School Health Education Programme focusing on adolescent health, menstrual hygiene and life skills.
-</p>
-</div>
-
-<div class="card">
-<h3>🤝 Tribal Development</h3>
-<p>
-Integrated development initiatives for tribal communities through education, health and livelihood.
-</p>
-</div>
-
-</div>
-
+    <div class="card">
+      <h3>🤝 Tribal Development</h3>
+      <p>
+        Integrated development initiatives for tribal communities through education, health and livelihood.
+      </p>
+    </div>
+  </div>
 </section>
 
-<footer>
-
-<p>
-© 2026 Yuva Chaithanya Seva Samithi (YCSS). All Rights Reserved.
-</p>
-<div class="social-icons">
-
-<a href="https://www.facebook.com/profile.php?id=100088439295978" target="_blank" title="Facebook">
-    <i class="fab fa-facebook-f"></i>
-</a>
-
-<a href="https://www.instagram.com/ycss322/" target="_blank" title="Instagram">
-    <i class="fab fa-instagram"></i>
-</a>
-
-<a href="https://www.linkedin.com/in/yuva-chaithanya-seva-samithi-446671330/?skipRedirect=true" target="_blank" title="LinkedIn">
-    <i class="fab fa-linkedin-in"></i>
-</a>
-
-<a href="https://www.youtube.com/" target="_blank" title="YouTube">
-<i class="fab fa-youtube"></i>
-</a>
-
-<a href="https://wa.me/919553946444" target="_blank" title="WhatsApp">
-<i class="fab fa-whatsapp"></i>
-</a>
-
-</div>
+<footer class="site-footer">
+  <p>
+    © 2026 Yuva Chaithanya Seva Samithi (YCSS). All Rights Reserved.
+  </p>
+  <div class="social-icons">
+    <a href="https://www.facebook.com/profile.php?id=100088439295978" target="_blank" rel="noopener" title="Facebook">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="https://www.instagram.com/ycss322/" target="_blank" rel="noopener" title="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://www.linkedin.com/in/yuva-chaithanya-seva-samithi-446671330/?skipRedirect=true" target="_blank" rel="noopener" title="LinkedIn">
+      <i class="fab fa-linkedin-in"></i>
+    </a>
+    <a href="https://www.youtube.com/" target="_blank" rel="noopener" title="YouTube">
+      <i class="fab fa-youtube"></i>
+    </a>
+    <a href="https://wa.me/919553946444" target="_blank" rel="noopener" title="WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
 </footer>
+
 <!-- Floating WhatsApp -->
-<a href="https://wa.me/919553946444"
-class="whatsapp-float"
-target="_blank">
-
-<span class="wa-icon">💬</span>
-
+<a href="https://wa.me/919553946444" class="whatsapp-float" target="_blank" rel="noopener">
+  <span class="wa-icon">💬</span>
 </a>
 
 <script src="script.js"></script>
-
 </body>
 </html>
