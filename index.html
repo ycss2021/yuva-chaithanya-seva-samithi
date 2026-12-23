@@ -113,10 +113,22 @@
 <section class="impact">
   <h2>Our Impact</h2>
   <div class="impact-grid">
-    <div class="impact-box"><h3>25+</h3><p>Villages Covered</p></div>
-    <div class="impact-box"><h3>12,000+</h3><p>Beneficiaries Reached</p></div>
-    <div class="impact-box"><h3>180+</h3><p>Volunteers</p></div>
-    <div class="impact-box"><h3>75+</h3><p>Awareness Programmes</p></div>
+    <div class="impact-box">
+      <h3>25+</h3>
+      <p>Villages Covered</p>
+    </div>
+    <div class="impact-box">
+      <h3>12,000+</h3>
+      <p>Beneficiaries Reached</p>
+    </div>
+    <div class="impact-box">
+      <h3>180+</h3>
+      <p>Volunteers</p>
+    </div>
+    <div class="impact-box">
+      <h3>75+</h3>
+      <p>Awareness Programmes</p>
+    </div>
   </div>
 </section>
 
@@ -193,18 +205,6 @@
   </div>
 </section>
 
-<section class="about-home">
-  <h2>Contact Us</h2>
-  <p class="contact-details">
-    <b>Yuva Chaithanya Seva Samithi (YCSS)</b><br>
-    President: Leela Vinod Kumar Nalla<br>
-    📍 Tatiparthi, Peddapuram, Kakinada District, AP – 533451<br>
-    📞 <a href="tel:+919553946444">+91 9553946444</a><br>
-    📧 <a href="mailto:info@ycssngo.org">info@ycssngo.org</a><br>
-    🌐 <a href="https://www.ycssngo.org" target="_blank" rel="noopener">www.ycssngo.org</a>
-  </p>
-</section>
-
 <footer id="ycssFooter">
   <div>
     <strong>Yuva Chaithanya Seva Samithi (YCSS)</strong>
@@ -246,5 +246,63 @@
 </a>
 
 <script src="script.js"></script>
+<script>
+(function () {
+  const boxes = document.querySelectorAll('.impact-box h3');
+  if (!boxes.length) return;
+
+  const items = Array.from(boxes).map((el) => {
+    const raw = el.textContent.trim();
+    const suffix = raw.endsWith('+') ? '+' : '';
+    const target = parseInt(raw.replace(/[^0-9]/g, ''), 10) || 0;
+    el.dataset.target = target;
+    el.dataset.suffix = suffix;
+    el.textContent = '0' + suffix;
+    return el;
+  });
+
+  function runCounters() {
+    items.forEach((el) => {
+      const target = parseInt(el.dataset.target, 10);
+      const suffix = el.dataset.suffix || '';
+      const duration = 1200;
+      const start = performance.now();
+
+      function step(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const current = Math.floor(progress * target);
+        el.textContent = current.toLocaleString('en-IN') + suffix;
+        if (progress < 1) {
+          requestAnimationFrame(step);
+        } else {
+          el.textContent = target.toLocaleString('en-IN') + suffix;
+        }
+      }
+      requestAnimationFrame(step);
+    });
+  }
+
+  const impactSection = document.querySelector('.impact');
+  if (!impactSection || !('IntersectionObserver' in window)) {
+    runCounters();
+    return;
+  }
+
+  let done = false;
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting && !done) {
+          done = true;
+          runCounters();
+          observer.disconnect();
+        }
+      });
+    },
+    { threshold: 0.25 }
+  );
+  observer.observe(impactSection);
+})();
+</script>
 </body>
 </html>
