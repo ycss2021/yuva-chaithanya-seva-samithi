@@ -4,168 +4,48 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About Us | YCSS NGO</title>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <style>
-.site-header {
-  background: #0b3c6d;
-  color: #fff;
-  padding: 10px 18px;
-}
+  body { margin: 0; font-family: Arial, sans-serif; background: #f5f7fa; color: #222; }
+  .site-header { background: #0b3c6d; color: #fff; padding: 10px 18px; }
+  .site-header .container { max-width: 1240px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .site-header .logo { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; white-space: nowrap; }
+  .site-header .logo img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+  .site-header .logo h1 { margin: 0; font-size: 20px; line-height: 1.1; }
+  .site-header .logo p { margin: 2px 0 0; font-size: 12px; opacity: 0.9; }
+  .nav-links { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .nav-links a { color: #fff; text-decoration: none; font-size: 13px; white-space: nowrap; }
+  .nav-links a.active { text-decoration: underline; text-underline-offset: 4px; }
+  .nav-links .donate-btn { background: #ff8c00; color: #fff; padding: 7px 14px; border-radius: 999px; font-weight: 600; }
 
-.site-header .container {
-  max-width: 1240px;
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
-}
+  .about-home, .vision-mission { max-width: 1100px; margin: 28px auto; padding: 0 16px; }
+  .vision-mission { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .vision-mission .box { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 3px 10px rgba(0,0,0,0.06); }
 
-.site-header .logo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: #fff;
-  text-decoration: none;
-  white-space: nowrap;
-}
+  .values-section { max-width: 1100px; margin: 32px auto 24px; padding: 0 16px; text-align: center; }
+  .values-section h2 { font-size: 28px; color: #0b3c6d; margin: 0 0 20px; }
+  .values-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .value-card { background: #fff; padding: 18px; border-radius: 10px; border-top: 4px solid #0b3c6d; box-shadow: 0 3px 10px rgba(0,0,0,0.08); text-align: center; }
+  .value-icon { font-size: 24px; margin-bottom: 6px; }
+  .value-card h3 { font-size: 18px; color: #0b3c6d; margin: 0 0 6px; }
+  .value-card p { font-size: 14px; color: #555; line-height: 1.45; margin: 0; }
 
-.site-header .logo img {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  object-fit: cover;
-}
+  .site-footer { background: #0b3c6d; color: #fff; text-align: center; padding: 28px 16px; margin-top: 36px; }
+  .site-footer p { margin: 6px 0; }
+  .social-links { display: flex; justify-content: center; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+  .social-links a { color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,0.45); border-radius: 999px; padding: 5px 11px; font-size: 12px; }
 
-.site-header .logo h1 {
-  margin: 0;
-  font-size: 20px;
-  line-height: 1.1;
-}
+  .whatsapp-float { position: fixed; right: 18px; bottom: 18px; width: 52px; height: 52px; border-radius: 50%; background: #25d366; color: #fff; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
 
-.site-header .logo p {
-  margin: 2px 0 0;
-  font-size: 12px;
-  opacity: 0.9;
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-.nav-links a {
-  color: #fff;
-  text-decoration: none;
-  font-size: 13px;
-  white-space: nowrap;
-}
-
-.nav-links a.active {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
-.nav-links .donate-btn {
-  background: #ff8c00;
-  color: #fff;
-  padding: 7px 14px;
-  border-radius: 999px;
-  font-weight: 600;
-}
-
-.values-section {
-  max-width: 1100px;
-  margin: 32px auto 24px;
-  padding: 0 16px;
-  text-align: center;
-}
-
-.values-section h2 {
-  font-size: 28px;
-  color: #0b3c6d;
-  margin: 0 0 20px;
-}
-
-.values-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.value-card {
-  background: #fff;
-  padding: 18px;
-  border-radius: 10px;
-  border-top: 4px solid #0b3c6d;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
-  text-align: center;
-}
-
-.value-icon {
-  font-size: 24px;
-  margin-bottom: 6px;
-}
-
-.value-card h3 {
-  font-size: 18px;
-  color: #0b3c6d;
-  margin: 0 0 6px;
-}
-
-.value-card p {
-  font-size: 14px;
-  color: #555;
-  line-height: 1.45;
-  margin: 0;
-}
-
-.site-footer {
-  background: #0b3c6d;
-  color: #fff;
-  text-align: center;
-  padding: 28px 16px;
-  margin-top: 36px;
-}
-
-.site-footer p {
-  margin: 6px 0;
-}
-
-.social-links {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-  margin-top: 12px;
-  flex-wrap: wrap;
-}
-
-.social-links a {
-  color: #fff;
-  text-decoration: none;
-  border: 1px solid rgba(255, 255, 255, 0.45);
-  border-radius: 999px;
-  padding: 5px 11px;
-  font-size: 12px;
-}
-
-@media (max-width: 900px) {
-  .values-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  @media (max-width: 900px) {
+    .values-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .vision-mission { grid-template-columns: 1fr; }
   }
-}
-
-@media (max-width: 600px) {
-  .values-grid {
-    grid-template-columns: 1fr;
+  @media (max-width: 600px) {
+    .values-grid { grid-template-columns: 1fr; }
   }
-}
 </style>
 </head>
-
 <body>
 
 <header class="site-header">
@@ -177,7 +57,6 @@
         <p>Yuva Chaithanya Seva Samithi</p>
       </div>
     </a>
-
     <nav class="nav-links">
       <a href="donate.html" class="donate-btn">❤️ Donate Now</a>
       <a href="index.html">Home</a>
@@ -195,54 +74,62 @@
 
 <section class="about-home">
   <h1>About YCSS</h1>
-  <p>
-    Yuva Chaithanya Seva Samithi (YCSS) is a registered non-profit organization established in 2021 under the Andhra Pradesh Societies Registration Act (Registration No. 322/2021). The organization works with a vision of building an inclusive, equitable and sustainable society where every individual can live with dignity, opportunity and security.
-  </p>
-  <p>
-    YCSS works closely with children, women, youth, tribal communities, schools, self-help groups and vulnerable families by implementing community-based development programmes across Andhra Pradesh.
-  </p>
+  <p>Yuva Chaithanya Seva Samithi (YCSS) is a registered non-profit organization established in 2021 under the Andhra Pradesh Societies Registration Act (Registration No. 322/2021). The organization works with a vision of building an inclusive, equitable and sustainable society where every individual can live with dignity, opportunity and security.</p>
+  <p>YCSS works closely with children, women, youth, tribal communities, schools, self-help groups and vulnerable families by implementing community-based development programmes across Andhra Pradesh.</p>
 </section>
 
 <section class="vision-mission">
   <div class="box">
     <h2>Our Vision</h2>
-    <p>
-      To create a healthy, educated, empowered and self-reliant society by promoting equality, justice, child protection and sustainable development.
-    </p>
+    <p>To create a healthy, educated, empowered and self-reliant society by promoting equality, justice, child protection and sustainable development.</p>
   </div>
-
   <div class="box">
     <h2>Our Mission</h2>
-    <p>
-      To empower vulnerable communities through quality interventions in health, education, women empowerment, livelihood promotion, environmental conservation and child protection.
-    </p>
+    <p>To empower vulnerable communities through quality interventions in health, education, women empowerment, livelihood promotion, environmental conservation and child protection.</p>
   </div>
 </section>
 
 <section class="values-section">
   <h2>Our Core Values</h2>
-
   <div class="values-grid">
-    <div class="value-card">
-      <div class="value-icon">🤝</div>
-      <h3>Integrity</h3>
-      <p>Transparency and accountability in every activity.</p>
-    </div>
+    <div class="value-card"><div class="value-icon">🤝</div><h3>Integrity</h3><p>Transparency and accountability in every activity.</p></div>
+    <div class="value-card"><div class="value-icon">❤️</div><h3>Respect</h3><p>Equal respect for every individual without discrimination.</p></div>
+    <div class="value-card"><div class="value-icon">💡</div><h3>Innovation</h3><p>Creative solutions for community development.</p></div>
+    <div class="value-card"><div class="value-icon">👥</div><h3>Participation</h3><p>Working together with communities and stakeholders.</p></div>
+    <div class="value-card"><div class="value-icon">🌱</div><h3>Sustainability</h3><p>Long-term development through local ownership.</p></div>
+    <div class="value-card"><div class="value-icon">🛡️</div><h3>Child First</h3><p>Ensuring every child's rights, safety and development.</p></div>
+  </div>
+</section>
 
-    <div class="value-card">
-      <div class="value-icon">❤️</div>
-      <h3>Respect</h3>
-      <p>Equal respect for every individual without discrimination.</p>
-    </div>
+<section class="about-home">
+  <h2>Registration Details</h2>
+  <p>
+    <b>Organization :</b> Yuva Chaithanya Seva Samithi (YCSS)<br><br>
+    <b>Registration No :</b> 322/2021<br><br>
+    <b>Registered Under :</b> Andhra Pradesh Societies Registration Act, 2001<br><br>
+    <b>President :</b> Leela Vinod Kumar Nalla<br><br>
+    <b>Email :</b> info@ycssngo.org<br><br>
+    <b>Mobile :</b> +91 9553946444
+  </p>
+</section>
 
-    <div class="value-card">
-      <div class="value-icon">💡</div>
-      <h3>Innovation</h3>
-      <p>Creative solutions for community development.</p>
-    </div>
+<footer class="site-footer">
+  <div>
+    <strong>Yuva Chaithanya Seva Samithi (YCSS)</strong>
+    <p>President: Leela Vinod Kumar Nalla</p>
+    <p>📞 +91 9553946444 • 📧 info@ycssngo.org • 🌐 www.ycssngo.org</p>
+  </div>
+  <p>© 2026 Yuva Chaithanya Seva Samithi (YCSS). All Rights Reserved.</p>
+  <div class="social-links">
+    <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://wa.me/919553946444" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</footer>
 
-    <div class="value-card">
-      <div class="value-icon">👥</div>
-      <h3>Participation</h3>
-      <p>Working together with communities and stakeholders.</p>
-    </div>
+<a href="https://wa.me/919553946444" class="whatsapp-float" target="_blank" rel="noopener">💬</a>
+<script src="script.js"></script>
+</body>
+</html>
