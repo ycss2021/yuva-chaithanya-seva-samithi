@@ -20,6 +20,10 @@
   gtag('config', 'G-Q05J0LCXW9');
 </script>
 <style>
+  html {
+    scroll-behavior: smooth;
+  }
+
   .copy-btn {
     margin-left: 8px;
     padding: 3px 9px;
@@ -34,6 +38,106 @@
   .copy-btn:hover {
     background: #0b3c6d;
     color: #fff;
+  }
+
+  /* Donation Impact Cards */
+  .impact-section {
+    padding: 40px 16px;
+    background: #f4f7fc;
+    text-align: center;
+  }
+  .impact-section h2 {
+    color: #0f3a6b;
+    font-size: 26px;
+    margin-bottom: 8px;
+  }
+  .impact-section .impact-subtitle {
+    color: #475569;
+    font-size: 15px;
+    margin-bottom: 32px;
+  }
+  .impact-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  .impact-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 26px 20px;
+    width: 290px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    text-align: center;
+    position: relative;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .impact-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(15,58,107,0.12);
+  }
+  .impact-card.popular {
+    border: 2px solid #f5c518;
+    box-shadow: 0 8px 20px rgba(15,58,107,0.12);
+  }
+  .impact-badge {
+    background: #f5c518;
+    color: #0f3a6b;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    letter-spacing: 0.5px;
+  }
+  .impact-card .impact-icon {
+    font-size: 32px;
+    margin-bottom: 8px;
+  }
+  .impact-card h3 {
+    color: #0f3a6b;
+    font-size: 28px;
+    margin: 0;
+  }
+  .impact-card .impact-title {
+    color: #1e293b;
+    font-weight: 700;
+    font-size: 16px;
+    margin: 10px 0 6px;
+  }
+  .impact-card .impact-desc {
+    color: #64748b;
+    font-size: 13.5px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+  }
+  .impact-btn {
+    display: inline-block;
+    width: 85%;
+    padding: 10px 0;
+    background: #0f3a6b;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  .impact-card.popular .impact-btn {
+    background: #f97316;
+  }
+  .impact-btn:hover {
+    opacity: 0.92;
+  }
+  .impact-note {
+    margin-top: 26px;
+    font-size: 13.5px;
+    color: #475569;
   }
 
   footer#ycssFooter {
@@ -123,6 +227,46 @@
   </p>
 </section>
 
+<!-- Donation Impact Cards Section -->
+<section class="impact-section">
+  <h2>Your Donation Creates Real Impact</h2>
+  <p class="impact-subtitle">Choose a cause you want to support today. Every contribution is eligible for 80G tax exemption.</p>
+
+  <div class="impact-cards">
+    <!-- Card 1: ₹500 -->
+    <div class="impact-card">
+      <div class="impact-icon">📚</div>
+      <h3>₹500</h3>
+      <p class="impact-title">Student School Kit</p>
+      <p class="impact-desc">Provides essential notebooks, pens, and school kit for 1 needy student.</p>
+      <a href="#payment-details" class="impact-btn">Donate ₹500</a>
+    </div>
+
+    <!-- Card 2: ₹1,000 (Highlighted) -->
+    <div class="impact-card popular">
+      <span class="impact-badge">MOST POPULAR</span>
+      <div class="impact-icon">📢</div>
+      <h3>₹1,000</h3>
+      <p class="impact-title">Village Awareness</p>
+      <p class="impact-desc">Supports a rural awareness programme on hygiene, education &amp; youth empowerment.</p>
+      <a href="#payment-details" class="impact-btn">Donate ₹1,000</a>
+    </div>
+
+    <!-- Card 3: ₹2,500 -->
+    <div class="impact-card">
+      <div class="impact-icon">🏥</div>
+      <h3>₹2,500</h3>
+      <p class="impact-title">Health Camp Support</p>
+      <p class="impact-desc">Helps cover basic checkups and medicines in our community health camp.</p>
+      <a href="#payment-details" class="impact-btn">Donate ₹2,500</a>
+    </div>
+  </div>
+
+  <p class="impact-note">
+    Have a custom amount in mind? Scroll down to donate via <strong>UPI / QR Code / Bank Transfer</strong>.
+  </p>
+</section>
+
 <section class="programs">
   <div class="program-grid">
     <div class="card">
@@ -141,7 +285,7 @@
   </div>
 </section>
 
-<section class="vision-mission">
+<section class="vision-mission" id="payment-details">
   <div class="box">
     <h2>📱 Scan &amp; Donate</h2>
     <img src="Scanernew.jpeg?v=1" alt="YCSS Donation QR Code" style="width:280px;max-width:100%;margin:auto;display:block;border-radius:10px;">
@@ -216,6 +360,15 @@
     </p>
   </div>
   <p>© 2026 Yuva Chaithanya Seva Samithi (YCSS). All Rights Reserved.</p>
+
+  <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 14px 0 18px;">
+    <span style="border: 1px solid #f5c518; color: #f5c518; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600;">✓ Registered NGO</span>
+    <span style="border: 1px solid rgba(255,255,255,0.35); color: #ffffff; padding: 4px 12px; border-radius: 20px; font-size: 12px;">12A</span>
+    <span style="border: 1px solid rgba(255,255,255,0.35); color: #ffffff; padding: 4px 12px; border-radius: 20px; font-size: 12px;">80G</span>
+    <span style="border: 1px solid rgba(255,255,255,0.35); color: #ffffff; padding: 4px 12px; border-radius: 20px; font-size: 12px;">CSR-1</span>
+    <span style="border: 1px solid rgba(255,255,255,0.35); color: #ffffff; padding: 4px 12px; border-radius: 20px; font-size: 12px;">NITI Aayog Darpan</span>
+  </div>
+
   <div class="ycss-social-icons">
     <a href="https://www.facebook.com/profile.php?id=100088439295978" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">
       <svg viewBox="0 0 24 24"><path d="M13.5 9H16V6h-2.5C11.6 6 10 7.6 10 9.5V12H8v3h2v6h3v-6h2.2l.8-3H13V9.5c0-.3.2-.5.5-.5z"/></svg>
