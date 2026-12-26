@@ -140,6 +140,50 @@
     color: #475569;
   }
 
+  /* Quick UPI Pay Buttons inside QR box */
+  .upi-quick-wrap {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px dashed #cbd5e1;
+    text-align: center;
+  }
+  .upi-quick-title {
+    font-size: 13px;
+    color: #334155;
+    font-weight: 600;
+    margin: 0 0 10px;
+  }
+  .upi-quick-btns {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+  .upi-quick-btn {
+    display: inline-block;
+    padding: 7px 14px;
+    background: #eef4fb;
+    border: 1px solid #0b3c6d;
+    color: #0b3c6d;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+  .upi-quick-btn:hover {
+    background: #0b3c6d;
+    color: #ffffff;
+  }
+  .upi-quick-btn.highlight {
+    background: #f97316;
+    border-color: #f97316;
+    color: #ffffff;
+  }
+  .upi-quick-btn.highlight:hover {
+    background: #ea580c;
+  }
+
   footer#ycssFooter {
     display: block !important;
     visibility: visible !important;
@@ -292,6 +336,15 @@
     <p style="margin-top:20px;">
       Scan the QR Code using any UPI App like Google Pay, PhonePe, Paytm or BHIM.
     </p>
+
+    <div class="upi-quick-wrap">
+      <p class="upi-quick-title">On Mobile? Tap to pay via UPI App:</p>
+      <div class="upi-quick-btns">
+        <a href="upi://pay?pa=msyuvachaithanyasevasamithi.eazypay@icici&pn=Yuva%20Chaithanya%20Seva%20Samithi&am=500&cu=INR&tn=Student%20School%20Kit" class="upi-quick-btn">Pay ₹500</a>
+        <a href="upi://pay?pa=msyuvachaithanyasevasamithi.eazypay@icici&pn=Yuva%20Chaithanya%20Seva%20Samithi&am=1000&cu=INR&tn=Village%20Awareness" class="upi-quick-btn highlight">Pay ₹1,000</a>
+        <a href="upi://pay?pa=msyuvachaithanyasevasamithi.eazypay@icici&pn=Yuva%20Chaithanya%20Seva%20Samithi&am=2500&cu=INR&tn=Health%20Camp%20Support" class="upi-quick-btn">Pay ₹2,500</a>
+      </div>
+    </div>
   </div>
 
   <div class="box">
