@@ -24,6 +24,30 @@
     scroll-behavior: smooth;
   }
 
+  /* Tight Spacing for Support, 80G Tax Benefit & Receipt Sections */
+  section.about-home {
+    padding: 20px 16px !important;
+    margin: 0 auto !important;
+  }
+  section.about-home h1,
+  section.about-home h2 {
+    margin: 0 0 8px !important;
+  }
+  section.about-home p {
+    margin: 0 auto !important;
+    line-height: 1.5 !important;
+    max-width: 780px;
+  }
+  section.about-home .btn {
+    margin-top: 12px !important;
+    display: inline-block;
+  }
+  .tax-meta {
+    margin-top: 8px !important;
+    font-size: 14.5px;
+    color: #0f3a6b;
+  }
+
   .copy-btn {
     margin-left: 8px;
     padding: 3px 9px;
@@ -42,19 +66,19 @@
 
   /* Donation Impact Cards (Compact Spacing) */
   .impact-section {
-    padding: 28px 14px;
+    padding: 24px 14px;
     background: #f4f7fc;
     text-align: center;
   }
   .impact-section h2 {
     color: #0f3a6b;
     font-size: 24px;
-    margin: 0 0 6px;
+    margin: 0 0 4px;
   }
   .impact-section .impact-subtitle {
     color: #475569;
     font-size: 14px;
-    margin: 0 0 20px;
+    margin: 0 0 18px;
   }
   .impact-cards {
     display: flex;
@@ -143,7 +167,7 @@
     opacity: 0.92;
   }
   .impact-note {
-    margin: 18px auto 0;
+    margin: 14px auto 0;
     font-size: 13px;
     color: #475569;
   }
@@ -199,8 +223,8 @@
     background: #002147 !important;
     color: #fff !important;
     text-align: center !important;
-    padding: 36px 16px !important;
-    margin-top: 32px !important;
+    padding: 30px 16px !important;
+    margin-top: 18px !important;
     position: relative !important;
     z-index: 2 !important;
   }
@@ -217,7 +241,7 @@
     justify-content: center !important;
     align-items: center !important;
     gap: 14px !important;
-    margin-top: 16px !important;
+    margin-top: 14px !important;
     flex-wrap: wrap !important;
   }
   footer#ycssFooter .ycss-social-icons a {
@@ -411,9 +435,10 @@
 <section class="about-home">
   <h2>Tax Benefit under Section 80G</h2>
   <p>
-    Donations made to <b>Yuva Chaithanya Seva Samithi (YCSS)</b> are eligible for tax benefits under Section 80G of the Income Tax Act, subject to applicable provisions.<br><br>
-    <b>80G Registration No:</b> AAATY8344D25HY02<br><br>
-    <b>PAN:</b> AAATY8344D
+    Donations made to <b>Yuva Chaithanya Seva Samithi (YCSS)</b> are eligible for tax benefits under Section 80G of the Income Tax Act, subject to applicable provisions.
+  </p>
+  <p class="tax-meta">
+    <b>80G Registration No:</b> AAATY8344D25HY02 &nbsp;|&nbsp; <b>PAN:</b> AAATY8344D
   </p>
 </section>
 
@@ -422,7 +447,6 @@
   <p>
     After making your donation, please submit your details using the form below. Our team will verify your donation and issue the official receipt.
   </p>
-  <br>
   <a href="https://docs.google.com/forms/d/e/1FAIpQLSf6cdYTZo0vEBJLbeIfsoH4aJa_eDizq3fSx574pCQpwl97Lw/viewform"
      target="_blank"
      rel="noopener"
