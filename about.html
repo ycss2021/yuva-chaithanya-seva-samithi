@@ -19,6 +19,10 @@
 <style>
   body { margin: 0; font-family: Arial, sans-serif; background: #f5f7fa; color: #222; }
 
+  /* Single-line header nav fix */
+  header nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  header nav a { white-space: nowrap; font-size: 13.5px; padding: 6px 9px; }
+
   .about-home, .vision-mission { max-width: 1100px; margin: 18px auto; padding: 16px 20px; }
   .about-home h1, .about-home h2 { margin: 0 0 10px; color: #0b3c6d; }
   .about-home p { margin: 0 0 10px; line-height: 1.6; }
@@ -38,23 +42,39 @@
 
   .reg-box {
     background: #fff;
-    border-radius: 10px;
-    padding: 16px 20px;
+    border-radius: 12px;
+    padding: 20px 22px;
     box-shadow: 0 3px 10px rgba(0,0,0,0.06);
-    text-align: left;
+    border: 1px solid #e2e8f0;
   }
-  .reg-box h2 { text-align: center; margin-bottom: 12px; }
-  .reg-list {
-    list-style: none;
-    margin: 0;
-    padding: 0;
+  .reg-box h2 { text-align: center; margin-bottom: 14px; }
+  .reg-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px 20px;
-    font-size: 15px;
-    line-height: 1.5;
+    gap: 12px 16px;
   }
-  .reg-list li { padding: 4px 0; border-bottom: 1px solid #eef2f6; }
+  .reg-item {
+    background: #f8fbff;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #0b3c6d;
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+  .reg-item.highlight { border-left-color: #f5c518; }
+  .reg-label {
+    display: block;
+    font-size: 11.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: #64748b;
+    font-weight: 700;
+    margin-bottom: 3px;
+  }
+  .reg-value {
+    font-size: 15px;
+    color: #1e293b;
+    font-weight: 600;
+  }
 
   footer#ycssFooter {
     display: block !important;
@@ -102,7 +122,7 @@
   @media (max-width: 900px) {
     .values-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .vision-mission { grid-template-columns: 1fr; }
-    .reg-list { grid-template-columns: 1fr; }
+    .reg-grid { grid-template-columns: 1fr; }
   }
   @media (max-width: 600px) {
     .values-grid { grid-template-columns: 1fr; }
@@ -166,32 +186,43 @@
 
 <section class="about-home reg-box">
   <h2>Registration Details</h2>
-  <ul class="reg-list">
-    <li><b>Organization:</b> Yuva Chaithanya Seva Samithi (YCSS)</li>
-    <li><b>Registration No:</b> 322/2021</li>
-    <li><b>Registered Under:</b> Andhra Pradesh Societies Registration Act, 2001</li>
-    <li><b>Email:</b> <a href="mailto:info@ycssngo.org">info@ycssngo.org</a></li>
-    <li><b>Mobile:</b> <a href="tel:+919553946444">+91 9553946444</a></li>
-  </ul>
+  <div class="reg-grid">
+    <div class="reg-item">
+      <span class="reg-label">Organization</span>
+      <span class="reg-value">Yuva Chaithanya Seva Samithi (YCSS)</span>
+    </div>
+    <div class="reg-item">
+      <span class="reg-label">Registration No</span>
+      <span class="reg-value">322/2021</span>
+    </div>
+    <div class="reg-item">
+      <span class="reg-label">Registered Under</span>
+      <span class="reg-value">Andhra Pradesh Societies Registration Act, 2001</span>
+    </div>
+    <div class="reg-item highlight">
+      <span class="reg-label">Compliance &amp; Tax Status</span>
+      <span class="reg-value">12A, 80G, CSR-1 &amp; NITI Aayog Darpan</span>
+    </div>
+  </div>
 </section>
 
 <footer id="ycssFooter">
   <div>
     <strong>Yuva Chaithanya Seva Samithi (YCSS)</strong>
-        <p>
+    <p>
       📞 <a href="tel:+919553946444">+91 9553946444</a> •
       📧 <a href="mailto:info@ycssngo.org">info@ycssngo.org</a> •
       🌐 <a href="https://www.ycssngo.org" target="_blank" rel="noopener">www.ycssngo.org</a>
     </p>
   </div>
   <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 14px 0 18px;">
-  <span style="border: 1px solid #f5c518; color: #f5c518; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600;">✓ Registered NGO</span>
-  <span style="border: 1px solid rgba(255,255,255,0.35); color: #ffffff; padding: 4px 12px; border-radius: 20px; font-size: 12px;">12A</span>
-  <span style="border: 1px solid rgba(255,255,255,0.35); color: #ffffff; padding: 4px 12px; border-radius: 20px; font-size: 12px;">80G</span>
-  <span style="border: 1px solid rgba(255,255,255,0.35); color: #ffffff; padding: 4px 12px; border-radius: 20px; font-size: 12px;">CSR-1</span>
-  <span style="border: 1px solid rgba(255,255,255,0.35); color: #ffffff; padding: 4px 12px; border-radius: 20px; font-size: 12px;">NITI Aayog Darpan</span>
-</div>
-  <p>© 2026 Yuva Chaithanya Seva Samithi (YCSS). All Rights Reserved.</p>
+    <span style="border: 1px solid #f5c518; color: #f5c518; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600;">✓ Registered NGO</span>
+    <span style="border: 1px solid rgba(255,255,255,0.35); color: #ffffff; padding: 4px 12px; border-radius: 20px; font-size: 12px;">12A</span>
+    <span style="border: 1px solid rgba(255,255,255,0.35); color: #ffffff; padding: 4px 12px; border-radius: 20px; font-size: 12px;">80G</span>
+    <span style="border: 1px solid rgba(255,255,255,0.35); color: #ffffff; padding: 4px 12px; border-radius: 20px; font-size: 12px;">CSR-1</span>
+    <span style="border: 1px solid rgba(255,255,255,0.35); color: #ffffff; padding: 4px 12px; border-radius: 20px; font-size: 12px;">NITI Aayog Darpan</span>
+  </div>
+  <p>© 2027 Yuva Chaithanya Seva Samithi (YCSS). All Rights Reserved.</p>
   <div class="ycss-social-icons">
     <a href="https://www.facebook.com/profile.php?id=100088439295978" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">
       <svg viewBox="0 0 24 24" width="22" height="22"><path d="M13.5 9H16V6h-2.5C11.6 6 10 7.6 10 9.5V12H8v3h2v6h3v-6h2.2l.8-3H13V9.5c0-.3.2-.5.5-.5z"/></svg>
