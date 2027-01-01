@@ -40,37 +40,37 @@
     color: #fff;
   }
 
-  /* Donation Impact Cards */
+  /* Donation Impact Cards (Compact Spacing) */
   .impact-section {
-    padding: 40px 16px;
+    padding: 28px 14px;
     background: #f4f7fc;
     text-align: center;
   }
   .impact-section h2 {
     color: #0f3a6b;
-    font-size: 26px;
-    margin-bottom: 8px;
+    font-size: 24px;
+    margin: 0 0 6px;
   }
   .impact-section .impact-subtitle {
     color: #475569;
-    font-size: 15px;
-    margin-bottom: 32px;
+    font-size: 14px;
+    margin: 0 0 20px;
   }
   .impact-cards {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 20px;
-    max-width: 1000px;
+    gap: 14px;
+    max-width: 1020px;
     margin: 0 auto;
   }
   .impact-card {
     background: #ffffff;
     border: 1px solid #e2e8f0;
     border-radius: 12px;
-    padding: 26px 20px;
-    width: 290px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    padding: 18px 16px;
+    width: 280px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
     text-align: center;
     position: relative;
     display: flex;
@@ -79,12 +79,12 @@
     transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
   .impact-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 10px 24px rgba(15,58,107,0.12);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(15,58,107,0.12);
   }
   .impact-card.popular {
     border: 2px solid #f5c518;
-    box-shadow: 0 8px 20px rgba(15,58,107,0.12);
+    box-shadow: 0 6px 16px rgba(15,58,107,0.12);
   }
   .impact-card.other-card {
     border: 2px dashed #0f3a6b;
@@ -93,48 +93,48 @@
   .impact-badge {
     background: #f5c518;
     color: #0f3a6b;
-    font-size: 11px;
+    font-size: 10.5px;
     font-weight: 700;
-    padding: 4px 12px;
+    padding: 3px 10px;
     border-radius: 20px;
     position: absolute;
-    top: -12px;
+    top: -11px;
     left: 50%;
     transform: translateX(-50%);
-    letter-spacing: 0.5px;
+    letter-spacing: 0.4px;
   }
   .impact-card .impact-icon {
-    font-size: 32px;
-    margin-bottom: 8px;
+    font-size: 28px;
+    margin-bottom: 4px;
   }
   .impact-card h3 {
     color: #0f3a6b;
-    font-size: 26px;
+    font-size: 24px;
     margin: 0;
   }
   .impact-card .impact-title {
     color: #1e293b;
     font-weight: 700;
-    font-size: 16px;
-    margin: 10px 0 6px;
+    font-size: 15px;
+    margin: 6px 0 4px;
   }
   .impact-card .impact-desc {
     color: #64748b;
-    font-size: 13.5px;
-    line-height: 1.5;
-    margin-bottom: 20px;
+    font-size: 13px;
+    line-height: 1.4;
+    margin: 0 0 14px;
   }
   .impact-btn {
     display: inline-block;
     width: 85%;
     margin: 0 auto;
-    padding: 10px 0;
+    padding: 9px 0;
     background: #0f3a6b;
     color: #ffffff;
     text-decoration: none;
     border-radius: 25px;
     font-weight: 600;
-    font-size: 14px;
+    font-size: 13.5px;
   }
   .impact-card.popular .impact-btn {
     background: #f97316;
@@ -143,15 +143,15 @@
     opacity: 0.92;
   }
   .impact-note {
-    margin-top: 26px;
-    font-size: 13.5px;
+    margin: 18px auto 0;
+    font-size: 13px;
     color: #475569;
   }
 
   /* Quick UPI Pay Buttons inside QR box */
   .upi-quick-wrap {
-    margin-top: 18px;
-    padding-top: 14px;
+    margin-top: 14px;
+    padding-top: 12px;
     border-top: 1px dashed #cbd5e1;
     text-align: center;
   }
@@ -159,7 +159,7 @@
     font-size: 13px;
     color: #334155;
     font-weight: 600;
-    margin: 0 0 10px;
+    margin: 0 0 8px;
   }
   .upi-quick-btns {
     display: flex;
@@ -169,12 +169,12 @@
   }
   .upi-quick-btn {
     display: inline-block;
-    padding: 7px 14px;
+    padding: 6px 12px;
     background: #eef4fb;
     border: 1px solid #0b3c6d;
     color: #0b3c6d;
     border-radius: 20px;
-    font-size: 13px;
+    font-size: 12.5px;
     font-weight: 600;
     text-decoration: none;
     transition: background 0.2s ease, color 0.2s ease;
@@ -285,49 +285,49 @@
   <p class="impact-subtitle">Choose a cause you want to support today. Every contribution is eligible for 80G tax exemption.</p>
 
   <div class="impact-cards">
-    <!-- Card 1: ₹500 -->
+    <!-- Card 1: Student School Kit - ₹1,000 -->
     <div class="impact-card">
       <div>
         <div class="impact-icon">📚</div>
-        <h3>₹500</h3>
-        <p class="impact-title">Student School Kit</p>
-        <p class="impact-desc">Provides essential notebooks, pens, and school kit for 1 needy student.</p>
-      </div>
-      <a href="https://razorpay.me/@yuvachaithanyasevasamithi" target="_blank" rel="noopener noreferrer" class="impact-btn">Donate ₹500</a>
-    </div>
-
-    <!-- Card 2: ₹1,000 (Highlighted) -->
-    <div class="impact-card popular">
-      <span class="impact-badge">MOST POPULAR</span>
-      <div>
-        <div class="impact-icon">📢</div>
         <h3>₹1,000</h3>
-        <p class="impact-title">Village Awareness</p>
-        <p class="impact-desc">Supports a rural awareness programme on hygiene, education &amp; youth empowerment.</p>
+        <p class="impact-title">Student School Kit</p>
+        <p class="impact-desc">Provides essential notebooks, pens, and school kit for needy students.</p>
       </div>
       <a href="https://razorpay.me/@yuvachaithanyasevasamithi" target="_blank" rel="noopener noreferrer" class="impact-btn">Donate ₹1,000</a>
     </div>
 
-    <!-- Card 3: ₹2,500 -->
-    <div class="impact-card">
-      <div>
-        <div class="impact-icon">🏥</div>
-        <h3>₹2,500</h3>
-        <p class="impact-title">Health Camp Support</p>
-        <p class="impact-desc">Helps cover basic checkups and medicines in our community health camp.</p>
-      </div>
-      <a href="https://razorpay.me/@yuvachaithanyasevasamithi" target="_blank" rel="noopener noreferrer" class="impact-btn">Donate ₹2,500</a>
-    </div>
-
-    <!-- Card 4: Food & Groceries Support -->
+    <!-- Card 2: Food & Groceries Support - ₹1,500 -->
     <div class="impact-card">
       <div>
         <div class="impact-icon">🍚</div>
         <h3>₹1,500</h3>
         <p class="impact-title">Food &amp; Groceries Support</p>
-        <p class="impact-desc">Provides essential groceries and nutritious meals for families and elderly people in need.</p>
+        <p class="impact-desc">Provides essential groceries and nutritious meals for families and elderly in need.</p>
       </div>
       <a href="https://razorpay.me/@yuvachaithanyasevasamithi" target="_blank" rel="noopener noreferrer" class="impact-btn">Donate ₹1,500</a>
+    </div>
+
+    <!-- Card 3: Village Awareness - ₹1,800 (Highlighted) -->
+    <div class="impact-card popular">
+      <span class="impact-badge">MOST POPULAR</span>
+      <div>
+        <div class="impact-icon">📢</div>
+        <h3>₹1,800</h3>
+        <p class="impact-title">Village Awareness</p>
+        <p class="impact-desc">Supports a rural awareness programme on hygiene, education &amp; youth empowerment.</p>
+      </div>
+      <a href="https://razorpay.me/@yuvachaithanyasevasamithi" target="_blank" rel="noopener noreferrer" class="impact-btn">Donate ₹1,800</a>
+    </div>
+
+    <!-- Card 4: Health Camp Support - ₹3,000 -->
+    <div class="impact-card">
+      <div>
+        <div class="impact-icon">🏥</div>
+        <h3>₹3,000</h3>
+        <p class="impact-title">Health Camp Support</p>
+        <p class="impact-desc">Helps cover basic checkups and medicines in our community health camp.</p>
+      </div>
+      <a href="https://razorpay.me/@yuvachaithanyasevasamithi" target="_blank" rel="noopener noreferrer" class="impact-btn">Donate ₹3,000</a>
     </div>
 
     <!-- Card 5: Other Amount / Misc -->
@@ -336,16 +336,14 @@
         <div class="impact-icon">💛</div>
         <h3>Other Amount</h3>
         <p class="impact-title">Misc / General Support</p>
-        <p class="impact-desc">Support urgent needs, community welfare &amp; miscellaneous activities with any amount you choose.</p>
+        <p class="impact-desc">Support urgent needs &amp; community welfare with any amount you choose.</p>
       </div>
       <a href="https://razorpay.me/@yuvachaithanyasevasamithi" target="_blank" rel="noopener noreferrer" class="impact-btn">Donate Any Amount</a>
     </div>
   </div>
 
   <p class="impact-note">
-    Prefer direct payment?
-    <a href="https://razorpay.me/@yuvachaithanyasevasamithi" target="_blank" rel="noopener noreferrer"><strong>Pay directly via Razorpay</strong></a>
-    or scroll down to donate via <strong>UPI / QR Code / Bank Transfer</strong>.
+    Enter your chosen amount on the Razorpay page, or scroll down for <strong>UPI / QR Code / Bank Transfer</strong>.
   </p>
 </section>
 
@@ -371,16 +369,17 @@
   <div class="box">
     <h2>📱 Scan &amp; Donate</h2>
     <img src="Scanernew.jpeg?v=1" alt="YCSS Donation QR Code" style="width:280px;max-width:100%;margin:auto;display:block;border-radius:10px;">
-    <p style="margin-top:20px;">
+    <p style="margin-top:16px;">
       Scan the QR Code using any UPI App like Google Pay, PhonePe, Paytm or BHIM.
     </p>
 
     <div class="upi-quick-wrap">
       <p class="upi-quick-title">On Mobile? Tap to pay via UPI App:</p>
       <div class="upi-quick-btns">
-        <a href="upi://pay?pa=msyuvachaithanyasevasamithi.eazypay@icici&pn=Yuva%20Chaithanya%20Seva%20Samithi&am=500&cu=INR&tn=Student%20School%20Kit" class="upi-quick-btn">Pay ₹500</a>
-        <a href="upi://pay?pa=msyuvachaithanyasevasamithi.eazypay@icici&pn=Yuva%20Chaithanya%20Seva%20Samithi&am=1000&cu=INR&tn=Village%20Awareness" class="upi-quick-btn highlight">Pay ₹1,000</a>
-        <a href="upi://pay?pa=msyuvachaithanyasevasamithi.eazypay@icici&pn=Yuva%20Chaithanya%20Seva%20Samithi&am=2500&cu=INR&tn=Health%20Camp%20Support" class="upi-quick-btn">Pay ₹2,500</a>
+        <a href="upi://pay?pa=msyuvachaithanyasevasamithi.eazypay@icici&pn=Yuva%20Chaithanya%20Seva%20Samithi&am=1000&cu=INR&tn=Student%20School%20Kit" class="upi-quick-btn">Pay ₹1,000</a>
+        <a href="upi://pay?pa=msyuvachaithanyasevasamithi.eazypay@icici&pn=Yuva%20Chaithanya%20Seva%20Samithi&am=1500&cu=INR&tn=Food%20and%20Groceries" class="upi-quick-btn">Pay ₹1,500</a>
+        <a href="upi://pay?pa=msyuvachaithanyasevasamithi.eazypay@icici&pn=Yuva%20Chaithanya%20Seva%20Samithi&am=1800&cu=INR&tn=Village%20Awareness" class="upi-quick-btn highlight">Pay ₹1,800</a>
+        <a href="upi://pay?pa=msyuvachaithanyasevasamithi.eazypay@icici&pn=Yuva%20Chaithanya%20Seva%20Samithi&am=3000&cu=INR&tn=Health%20Camp%20Support" class="upi-quick-btn">Pay ₹3,000</a>
       </div>
     </div>
   </div>
