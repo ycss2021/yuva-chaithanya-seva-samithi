@@ -73,6 +73,9 @@
     box-shadow: 0 4px 12px rgba(0,0,0,0.05);
     text-align: center;
     position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
   .impact-card:hover {
@@ -82,6 +85,10 @@
   .impact-card.popular {
     border: 2px solid #f5c518;
     box-shadow: 0 8px 20px rgba(15,58,107,0.12);
+  }
+  .impact-card.other-card {
+    border: 2px dashed #0f3a6b;
+    background: #f8fbff;
   }
   .impact-badge {
     background: #f5c518;
@@ -102,7 +109,7 @@
   }
   .impact-card h3 {
     color: #0f3a6b;
-    font-size: 28px;
+    font-size: 26px;
     margin: 0;
   }
   .impact-card .impact-title {
@@ -120,6 +127,7 @@
   .impact-btn {
     display: inline-block;
     width: 85%;
+    margin: 0 auto;
     padding: 10px 0;
     background: #0f3a6b;
     color: #ffffff;
@@ -279,35 +287,63 @@
   <div class="impact-cards">
     <!-- Card 1: ₹500 -->
     <div class="impact-card">
-      <div class="impact-icon">📚</div>
-      <h3>₹500</h3>
-      <p class="impact-title">Student School Kit</p>
-      <p class="impact-desc">Provides essential notebooks, pens, and school kit for 1 needy student.</p>
+      <div>
+        <div class="impact-icon">📚</div>
+        <h3>₹500</h3>
+        <p class="impact-title">Student School Kit</p>
+        <p class="impact-desc">Provides essential notebooks, pens, and school kit for 1 needy student.</p>
+      </div>
       <a href="https://razorpay.me/@yuvachaithanyasevasamithi" target="_blank" rel="noopener noreferrer" class="impact-btn">Donate ₹500</a>
     </div>
 
     <!-- Card 2: ₹1,000 (Highlighted) -->
     <div class="impact-card popular">
       <span class="impact-badge">MOST POPULAR</span>
-      <div class="impact-icon">📢</div>
-      <h3>₹1,000</h3>
-      <p class="impact-title">Village Awareness</p>
-      <p class="impact-desc">Supports a rural awareness programme on hygiene, education &amp; youth empowerment.</p>
+      <div>
+        <div class="impact-icon">📢</div>
+        <h3>₹1,000</h3>
+        <p class="impact-title">Village Awareness</p>
+        <p class="impact-desc">Supports a rural awareness programme on hygiene, education &amp; youth empowerment.</p>
+      </div>
       <a href="https://razorpay.me/@yuvachaithanyasevasamithi" target="_blank" rel="noopener noreferrer" class="impact-btn">Donate ₹1,000</a>
     </div>
 
     <!-- Card 3: ₹2,500 -->
     <div class="impact-card">
-      <div class="impact-icon">🏥</div>
-      <h3>₹2,500</h3>
-      <p class="impact-title">Health Camp Support</p>
-      <p class="impact-desc">Helps cover basic checkups and medicines in our community health camp.</p>
+      <div>
+        <div class="impact-icon">🏥</div>
+        <h3>₹2,500</h3>
+        <p class="impact-title">Health Camp Support</p>
+        <p class="impact-desc">Helps cover basic checkups and medicines in our community health camp.</p>
+      </div>
       <a href="https://razorpay.me/@yuvachaithanyasevasamithi" target="_blank" rel="noopener noreferrer" class="impact-btn">Donate ₹2,500</a>
+    </div>
+
+    <!-- Card 4: Food & Groceries Support -->
+    <div class="impact-card">
+      <div>
+        <div class="impact-icon">🍚</div>
+        <h3>₹1,500</h3>
+        <p class="impact-title">Food &amp; Groceries Support</p>
+        <p class="impact-desc">Provides essential groceries and nutritious meals for families and elderly people in need.</p>
+      </div>
+      <a href="https://razorpay.me/@yuvachaithanyasevasamithi" target="_blank" rel="noopener noreferrer" class="impact-btn">Donate ₹1,500</a>
+    </div>
+
+    <!-- Card 5: Other Amount / Misc -->
+    <div class="impact-card other-card">
+      <div>
+        <div class="impact-icon">💛</div>
+        <h3>Other Amount</h3>
+        <p class="impact-title">Misc / General Support</p>
+        <p class="impact-desc">Support urgent needs, community welfare &amp; miscellaneous activities with any amount you choose.</p>
+      </div>
+      <a href="https://razorpay.me/@yuvachaithanyasevasamithi" target="_blank" rel="noopener noreferrer" class="impact-btn">Donate Any Amount</a>
     </div>
   </div>
 
   <p class="impact-note">
-    Have a custom amount in mind?
+    Prefer direct payment?
     <a href="https://razorpay.me/@yuvachaithanyasevasamithi" target="_blank" rel="noopener noreferrer"><strong>Pay directly via Razorpay</strong></a>
     or scroll down to donate via <strong>UPI / QR Code / Bank Transfer</strong>.
   </p>
@@ -363,7 +399,8 @@
       <button type="button" class="copy-btn" onclick="copyText('accNo', this)">Copy</button><br><br>
 
       <b>IFSC Code:</b><br>
-      ICIC0000678<br><br>
+      <span id="ifscCode">ICIC0000678</span>
+      <button type="button" class="copy-btn" onclick="copyText('ifscCode', this)">Copy</button><br><br>
 
       <b>UPI ID:</b><br>
       <span id="upiId">msyuvachaithanyasevasamithi.eazypay@icici</span>
